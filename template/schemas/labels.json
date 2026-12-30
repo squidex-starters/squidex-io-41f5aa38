@@ -1,0 +1,143 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "labels",
+  "isSingleton": false,
+  "schemaType": "Singleton",
+  "schema": {
+    "properties": {
+      "label": "Labels"
+    },
+    "isPublished": true,
+    "fields": [
+      {
+        "name": "blogTitle",
+        "properties": {
+          "label": "Title of the blog",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "blogDescription",
+        "properties": {
+          "label": "Description of the blog",
+          "fieldType": "String",
+          "editor": "TextArea"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "blogUpdated",
+        "properties": {
+          "label": "Label of the last update",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "blogNext",
+        "properties": {
+          "label": "Link to older articles",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "home",
+        "properties": {
+          "label": "Home",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "blog",
+        "properties": {
+          "label": "Blog",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "previousPost",
+        "properties": {
+          "label": "Previous post",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "nextPost",
+        "properties": {
+          "label": "Next post",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "backToBlog",
+        "properties": {
+          "label": "Back to all posts",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "share",
+        "properties": {
+          "label": "Share this post",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "shareX",
+        "properties": {
+          "label": "Share on X",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "shareLinkedIn",
+        "properties": {
+          "label": "Share on LinkedIn",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "shareHackerNews",
+        "properties": {
+          "label": "Share on Hacker News",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

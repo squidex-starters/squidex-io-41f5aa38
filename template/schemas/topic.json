@@ -1,0 +1,134 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "topic",
+  "isSingleton": false,
+  "schemaType": "Component",
+  "schema": {
+    "properties": {
+      "label": "Topic"
+    },
+    "isPublished": true,
+    "category": "Sections",
+    "fields": [
+      {
+        "name": "anchor",
+        "properties": {
+          "label": "Anchor",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "title",
+        "properties": {
+          "label": "Title",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "text",
+        "properties": {
+          "label": "Text",
+          "fieldType": "String",
+          "editor": "TextArea"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "items",
+        "properties": {
+          "label": "Items",
+          "fieldType": "Array",
+          "calculatedDefaultValue": "EmptyArray"
+        },
+        "nested": [
+          {
+            "name": "image",
+            "properties": {
+              "label": "Image",
+              "fieldType": "Assets",
+              "expectedType": "Image",
+              "mustBeImage": true,
+              "maxItems": 1,
+              "resolveFirst": true,
+              "resolveImage": true,
+              "previewMode": "ImageAndFileName"
+            }
+          },
+          {
+            "name": "badge",
+            "properties": {
+              "label": "Badge",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "title",
+            "properties": {
+              "label": "Title",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "text",
+            "properties": {
+              "label": "Text",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "TextArea"
+            }
+          },
+          {
+            "name": "linkIntro",
+            "properties": {
+              "label": "Words before the links",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "linkLabel",
+            "properties": {
+              "label": "Label of the link",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "linkUrl",
+            "properties": {
+              "label": "Address of the link",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "secondLabel",
+            "properties": {
+              "label": "Label of the second link",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "secondUrl",
+            "properties": {
+              "label": "Address of the second link",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          }
+        ],
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

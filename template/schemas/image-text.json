@@ -1,0 +1,84 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "image-text",
+  "isSingleton": false,
+  "schemaType": "Component",
+  "schema": {
+    "properties": {
+      "label": "Text with image"
+    },
+    "isPublished": true,
+    "category": "Sections",
+    "fields": [
+      {
+        "name": "title",
+        "properties": {
+          "label": "Title",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "subtitle",
+        "properties": {
+          "label": "Subtitle",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "text",
+        "properties": {
+          "label": "Text",
+          "fieldType": "String",
+          "editor": "RichText"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "image",
+        "properties": {
+          "label": "Image",
+          "fieldType": "Assets",
+          "expectedType": "Image",
+          "mustBeImage": true,
+          "maxItems": 1,
+          "resolveFirst": true,
+          "resolveImage": true,
+          "previewMode": "ImageAndFileName"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "points",
+        "properties": {
+          "label": "Points",
+          "fieldType": "Tags",
+          "editor": "Tags"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "buttonLabel",
+        "properties": {
+          "label": "Label of the button",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "buttonUrl",
+        "properties": {
+          "label": "Address of the button",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

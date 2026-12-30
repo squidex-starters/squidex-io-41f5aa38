@@ -1,0 +1,109 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "card-grid",
+  "isSingleton": false,
+  "schemaType": "Component",
+  "schema": {
+    "properties": {
+      "label": "Card grid"
+    },
+    "isPublished": true,
+    "category": "Sections",
+    "fields": [
+      {
+        "name": "anchor",
+        "properties": {
+          "label": "Anchor",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "title",
+        "properties": {
+          "label": "Title",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "text",
+        "properties": {
+          "label": "Text",
+          "fieldType": "String",
+          "editor": "TextArea"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "cards",
+        "properties": {
+          "label": "Cards",
+          "fieldType": "Array",
+          "calculatedDefaultValue": "EmptyArray"
+        },
+        "nested": [
+          {
+            "name": "image",
+            "properties": {
+              "label": "Image",
+              "fieldType": "Assets",
+              "expectedType": "Image",
+              "mustBeImage": true,
+              "maxItems": 1,
+              "resolveFirst": true,
+              "resolveImage": true,
+              "previewMode": "ImageAndFileName"
+            }
+          },
+          {
+            "name": "title",
+            "properties": {
+              "label": "Title",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "subtitle",
+            "properties": {
+              "label": "Subtitle",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "text",
+            "properties": {
+              "label": "Text",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "TextArea"
+            }
+          },
+          {
+            "name": "linkLabel",
+            "properties": {
+              "label": "Label of the link",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "linkUrl",
+            "properties": {
+              "label": "Address of the link",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          }
+        ],
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

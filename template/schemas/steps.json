@@ -1,0 +1,108 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "steps",
+  "isSingleton": false,
+  "schemaType": "Component",
+  "schema": {
+    "properties": {
+      "label": "Explanation with steps"
+    },
+    "isPublished": true,
+    "category": "Sections",
+    "fields": [
+      {
+        "name": "title",
+        "properties": {
+          "label": "Title",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "text",
+        "properties": {
+          "label": "Text",
+          "fieldType": "String",
+          "editor": "TextArea"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "stepsTitle",
+        "properties": {
+          "label": "Title of the steps",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "stepsText",
+        "properties": {
+          "label": "Text of the steps",
+          "fieldType": "String",
+          "editor": "TextArea"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "steps",
+        "properties": {
+          "label": "Steps",
+          "fieldType": "Tags",
+          "editor": "Tags"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "details",
+        "properties": {
+          "label": "Questions",
+          "fieldType": "Array",
+          "calculatedDefaultValue": "EmptyArray"
+        },
+        "nested": [
+          {
+            "name": "question",
+            "properties": {
+              "label": "Question",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "answer",
+            "properties": {
+              "label": "Answer",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "TextArea"
+            }
+          }
+        ],
+        "partitioning": "invariant"
+      },
+      {
+        "name": "buttonLabel",
+        "properties": {
+          "label": "Label of the button",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "buttonUrl",
+        "properties": {
+          "label": "Address of the button",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

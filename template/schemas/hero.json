@@ -1,0 +1,170 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "hero",
+  "isSingleton": false,
+  "schemaType": "Component",
+  "schema": {
+    "properties": {
+      "label": "Hero"
+    },
+    "isPublished": true,
+    "category": "Sections",
+    "fields": [
+      {
+        "name": "badge",
+        "properties": {
+          "label": "Badge",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "eyebrow",
+        "properties": {
+          "label": "Line above the title",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "title",
+        "properties": {
+          "label": "Title",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "highlight",
+        "properties": {
+          "label": "Highlighted word",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "titleAfter",
+        "properties": {
+          "label": "Words after the highlighted word",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "titleSecond",
+        "properties": {
+          "label": "Second line of the title",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "highlightSecond",
+        "properties": {
+          "label": "Second highlighted word",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "lines",
+        "properties": {
+          "label": "Text lines",
+          "fieldType": "Tags",
+          "editor": "Tags"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "buttons",
+        "properties": {
+          "label": "Buttons",
+          "fieldType": "Array",
+          "calculatedDefaultValue": "EmptyArray"
+        },
+        "nested": [
+          {
+            "name": "label",
+            "properties": {
+              "label": "Label",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "url",
+            "properties": {
+              "label": "Address",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "style",
+            "properties": {
+              "label": "Style",
+              "fieldType": "String",
+              "editor": "Dropdown",
+              "allowedValues": [
+                "primary",
+                "secondary"
+              ]
+            }
+          }
+        ],
+        "partitioning": "invariant"
+      },
+      {
+        "name": "points",
+        "properties": {
+          "label": "Points",
+          "fieldType": "Tags",
+          "editor": "Tags"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "screenshot",
+        "properties": {
+          "label": "Screenshot of the product",
+          "fieldType": "Assets",
+          "expectedType": "Image",
+          "mustBeImage": true,
+          "maxItems": 1,
+          "resolveFirst": true,
+          "resolveImage": true,
+          "previewMode": "ImageAndFileName"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "screenshotAlt",
+        "properties": {
+          "label": "Description of the screenshot",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "screenshotUrl",
+        "properties": {
+          "label": "Address shown above the screenshot",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

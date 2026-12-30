@@ -1,0 +1,97 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "posts",
+  "isSingleton": false,
+  "schemaType": "Default",
+  "schema": {
+    "properties": {
+      "label": "Blog posts"
+    },
+    "isPublished": true,
+    "fieldsInLists": [
+      "data.title",
+      "data.slug",
+      "status"
+    ],
+    "fieldsInReferences": [
+      "data.title"
+    ],
+    "fields": [
+      {
+        "name": "title",
+        "properties": {
+          "label": "Title",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "slug",
+        "properties": {
+          "label": "Slug",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Slug",
+          "isUnique": true,
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "patternMessage": "Use lowercase letters, numbers and dashes only."
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "summary",
+        "properties": {
+          "label": "Summary",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "TextArea"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "published",
+        "properties": {
+          "label": "Published",
+          "isRequired": true,
+          "fieldType": "DateTime",
+          "editor": "Date"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "readTime",
+        "properties": {
+          "label": "Reading time",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "originalUrl",
+        "properties": {
+          "label": "Original address",
+          "hints": "Used when the post has no text here.",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "sections",
+        "properties": {
+          "label": "Text",
+          "fieldType": "Components",
+          "calculatedDefaultValue": "EmptyArray",
+          "schemaIds": [
+            "rich-text",
+            "figure"
+          ]
+        },
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "hosting-options",
+  "isSingleton": false,
+  "schemaType": "Component",
+  "schema": {
+    "properties": {
+      "label": "Hosting options"
+    },
+    "isPublished": true,
+    "category": "Sections",
+    "fields": [
+      {
+        "name": "title",
+        "properties": {
+          "label": "Title",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "options",
+        "properties": {
+          "label": "Options",
+          "fieldType": "Array",
+          "calculatedDefaultValue": "EmptyArray"
+        },
+        "nested": [
+          {
+            "name": "name",
+            "properties": {
+              "label": "Name",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "badge",
+            "properties": {
+              "label": "Badge",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "prefix",
+            "properties": {
+              "label": "Word before the price",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "price",
+            "properties": {
+              "label": "Price",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "period",
+            "properties": {
+              "label": "Period",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "text",
+            "properties": {
+              "label": "Text",
+              "fieldType": "String",
+              "editor": "TextArea"
+            }
+          },
+          {
+            "name": "points",
+            "properties": {
+              "label": "Points",
+              "fieldType": "Tags",
+              "editor": "Tags"
+            }
+          },
+          {
+            "name": "buttonLabel",
+            "properties": {
+              "label": "Label of the button",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "buttonUrl",
+            "properties": {
+              "label": "Address of the button",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          }
+        ],
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

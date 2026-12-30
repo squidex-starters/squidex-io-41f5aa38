@@ -1,0 +1,210 @@
+{
+  "$schema": "./../../__json/contents.json",
+  "contents": [
+    {
+      "id": "0d472e25-9232-6e83-5390-848d17afed74",
+      "schema": "settings",
+      "status": "Published",
+      "data": {
+        "name": {
+          "iv": "Squidex"
+        },
+        "logo": {
+          "iv": [
+            "6a6f176b-2339-c377-a941-c2517b8b5559"
+          ]
+        },
+        "menu": {
+          "iv": [
+            {
+              "label": "Features",
+              "url": "/features"
+            },
+            {
+              "label": "Integrations",
+              "url": "/integrations"
+            },
+            {
+              "label": "Pricing",
+              "url": "/pricing"
+            },
+            {
+              "label": "Help and Support",
+              "url": "/help"
+            }
+          ]
+        },
+        "buttons": {
+          "iv": [
+            {
+              "label": "Log in",
+              "url": "https://cloud.squidex.io",
+              "style": "secondary"
+            },
+            {
+              "label": "Sign Up",
+              "url": "https://cloud.squidex.io",
+              "style": "primary"
+            }
+          ]
+        },
+        "communityLabel": {
+          "iv": "Community"
+        },
+        "community": {
+          "iv": [
+            {
+              "label": "Github",
+              "url": "https://github.com/squidex/squidex",
+              "image": [
+                "68f72a06-ddcf-a442-2992-b17a4a31ada1"
+              ]
+            },
+            {
+              "label": "Gitbook",
+              "url": "https://docs.squidex.io",
+              "image": [
+                "89278f30-28c9-2bd1-6ce4-4a3f10d69388"
+              ]
+            },
+            {
+              "label": "Medium",
+              "url": "https://medium.com/squidex",
+              "image": [
+                "d21aab02-aaff-7216-4a15-ef068e396ebe"
+              ]
+            },
+            {
+              "label": "Squidex support forum",
+              "url": "https://support.squidex.io",
+              "image": [
+                "b897b777-8e95-b923-0da3-6addd3e8e395"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "iv": [
+            {
+              "group": "Company",
+              "label": "Cloud",
+              "url": "https://cloud.squidex.io"
+            },
+            {
+              "group": "Company",
+              "label": "Documentation",
+              "url": "https://docs.squidex.io"
+            },
+            {
+              "group": "Company",
+              "label": "Changelog",
+              "url": "https://squidex.io/changelog"
+            },
+            {
+              "group": "Company",
+              "label": "Status",
+              "url": "https://status.squidex.io"
+            },
+            {
+              "group": "Company",
+              "label": "Support",
+              "url": "https://support.squidex.io"
+            },
+            {
+              "group": "Company",
+              "label": "Pricing",
+              "url": "/pricing"
+            },
+            {
+              "group": "Company",
+              "label": "Blog",
+              "url": "/blog"
+            },
+            {
+              "group": "Compare Features",
+              "label": "Compare Features",
+              "url": "https://squidex.io/comparison"
+            },
+            {
+              "group": "Compare Features",
+              "label": "Squidex vs Directus",
+              "url": "/comparison/directus"
+            },
+            {
+              "group": "Compare Features",
+              "label": "Squidex vs Strapi",
+              "url": "/comparison/strapi"
+            },
+            {
+              "group": "Compare Features",
+              "label": "Squidex vs Prismic",
+              "url": "https://squidex.io/comparison/prismic"
+            },
+            {
+              "group": "Compare Features",
+              "label": "Squidex vs Hygraph",
+              "url": "https://squidex.io/comparison/hygraph"
+            },
+            {
+              "group": "Compare Features",
+              "label": "Squidex vs Contentful",
+              "url": "https://squidex.io/comparison/contentful"
+            },
+            {
+              "group": "About",
+              "label": "Terms of Use",
+              "url": "https://squidex.io/terms"
+            },
+            {
+              "group": "About",
+              "label": "Privacy",
+              "url": "https://squidex.io/privacy"
+            },
+            {
+              "group": "About",
+              "label": "Legal",
+              "url": "https://squidex.io/legal"
+            },
+            {
+              "group": "About",
+              "label": "Sitemap",
+              "url": "https://squidex.io/sitemap"
+            },
+            {
+              "group": "Follow Us",
+              "label": "LinkedIn",
+              "url": "https://www.linkedin.com/company/squidex"
+            },
+            {
+              "group": "Follow Us",
+              "label": "Twitter",
+              "url": "https://twitter.com/squidexcms"
+            },
+            {
+              "group": "Follow Us",
+              "label": "Github",
+              "url": "https://github.com/squidex/squidex"
+            },
+            {
+              "group": "Follow Us",
+              "label": "Medium",
+              "url": "https://medium.com/squidex"
+            }
+          ]
+        },
+        "ctaTitle": {
+          "iv": "Ready to give it a try?"
+        },
+        "ctaText": {
+          "iv": "Create a free account and build your own content database"
+        },
+        "ctaLabel": {
+          "iv": "Create a free Account"
+        },
+        "ctaUrl": {
+          "iv": "https://cloud.squidex.io"
+        }
+      }
+    }
+  ]
+}

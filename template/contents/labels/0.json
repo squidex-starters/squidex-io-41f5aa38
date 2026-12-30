@@ -1,0 +1,51 @@
+{
+  "$schema": "./../../__json/contents.json",
+  "contents": [
+    {
+      "id": "cb1a38f0-62ee-3526-daa5-3560a1609d67",
+      "schema": "labels",
+      "status": "Published",
+      "data": {
+        "blogTitle": {
+          "iv": "Squidex Blog, Updates and News"
+        },
+        "blogDescription": {
+          "iv": "News, tutorials and release announcements from the team behind Squidex, the open source headless CMS."
+        },
+        "blogUpdated": {
+          "iv": "Last Update:"
+        },
+        "blogNext": {
+          "iv": "Next"
+        },
+        "home": {
+          "iv": "Home"
+        },
+        "blog": {
+          "iv": "Blog"
+        },
+        "previousPost": {
+          "iv": "Previous post"
+        },
+        "nextPost": {
+          "iv": "Next post"
+        },
+        "backToBlog": {
+          "iv": "Back to all posts"
+        },
+        "share": {
+          "iv": "Share this post"
+        },
+        "shareX": {
+          "iv": "X"
+        },
+        "shareLinkedIn": {
+          "iv": "LinkedIn"
+        },
+        "shareHackerNews": {
+          "iv": "Hacker News"
+        }
+      }
+    }
+  ]
+}
